@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>游雅妮 - 个人网页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2c3e50, #4a6572);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .header-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .header-content p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            color: #2c3e50;
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+            margin-bottom: 1.5rem;
+        }
+        
+        .personal-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+        
+        .info-label {
+            font-weight: bold;
+            min-width: 100px;
+            color: #2c3e50;
+        }
+        
+        .university-info {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+            border-left: 4px solid #e74c3c;
+        }
+        
+        .university-highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .highlight-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2rem;
+            }
+            
+            .personal-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .university-highlights {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>游雅妮</h1>
+            <p>武夷学院 - 文化产业管理专业</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section class="section">
+            <h2>个人信息</h2>
+            <div class="personal-info">
+                <div class="info-item">
+                    <span class="info-label">姓名：</span>
+                    <span>游雅妮</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">性别：</span>
+                    <span>女</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">学校：</span>
+                    <span>武夷学院</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">专业：</span>
+                    <span>文化产业管理</span>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>学校介绍</h2>
+            <div class="university-info">
+                <p>武夷学院是位于福建省武夷山市的公办全日制普通本科院校，2007年由南平师范高等专科学校升格而成，现为硕士学位授予单位、福建省一流应用型建设高校[6,7](@ref)。</p>
+                
+                <div class="university-highlights">
+                    <div class="highlight-card">
+                        <h3>学校特色</h3>
+                        <p>以茶、旅、艺、生态为学科特色</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h3>培养目标</h3>
+                        <p>致力于培养高素质应用型人才</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h3>学校性质</h3>
+                        <p>公办全日制普通本科院校</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>专业介绍</h2>
+            <div class="university-info">
+                <p><strong>文化产业管理专业</strong>培养适应文化产业快速发展需要，熟练掌握文化行政管理和文化企业经营专业知识，文化政策与法律知识，具有国际视野、创业精神、社会责任和国际文化传播能力[7,8](@ref)。</p>
+                
+                <h3 style="margin-top: 1.5rem; color: #2c3e50;">主要课程</h3>
+                <ul style="padding-left: 1.5rem; margin-top: 0.5rem;">
+                    <li>文化产业管理概论</li>
+                    <li>文化产业经济学</li>
+                    <li>中国文化史</li>
+                    <li>文化资源概论</li>
+                    <li>公共事业管理</li>
+                    <li>文化经纪理论与实务</li>
+                </ul>
+                
+                <h3 style="margin-top: 1.5rem; color: #2c3e50;">就业方向</h3>
+                <p style="margin-top: 0.5rem;">毕业生可在文化管理机关、文化企事业单位、新闻出版机构、艺术产业机构、文化传媒机构等部门从事文化艺术管理、行政管理、企业管理等工作[7,8](@ref)。</p>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 游雅妮 - 个人网页 | 武夷学院文化产业管理专业</p>
+        <p style="margin-top: 0.5rem; opacity: 0.8;">本网页仅用于学习展示</p>
+    </footer>
+</body>
+</html>
